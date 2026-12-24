@@ -9,7 +9,7 @@
 \emergencystretch=2em
 \title{Light-cone cusps and the continuum limit\\of the causal set d'Alembertian in four dimensions}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 1.2, 24 December 2026}
+\date{Preprint, version 1.3, 24 December 2026}
 \begin{document}
 \maketitle
 
@@ -75,7 +75,7 @@ Hence Conjecture 1 of \cite{D} and Conjecture $1'$ of \cite{DLL}, as they are st
 \item It is \emph{not} a statement that causal set theory is wrong. It concerns the mean over sprinklings, for one family of operators and its action, at a caustic.
 \item For regions smaller than the distance to the first caustic nothing changes. The theorem of \cite{BBD} and all calculations for flat or weakly curved regions are untouched. So is the thesis form of the conjecture as far as convex normal neighbourhoods are concerned, since $p$ and $x_0$ are conjugate. We say nothing about other readings of the thesis form.
 \item We treat one explicit spacetime and not all of them. Here we prove nothing about spacetimes without cusps. The second paper \cite{C2} shows in $d=4$ that $B_\rho\phi(x)\to(\Box-\frac12R)\phi(x)$ if no point of $\partial J^-(x)\cap\operatorname{supp}\phi$ is conjugate to $x$ along a null geodesic, and it proves the limit of the mean action for compact regions $J^+(P)\cap J^-(Q)$, where $P$ and $Q$ are each a point or a spacelike Cauchy hypersurface, if there are no null conjugate pairs, no null geodesic joins two end points, and the joint is regular. The regions $D_s$ of Theorem~\ref{BB} are not of this form.
-\item Theorem~\ref{BB} says that the mean action of $D_s$ is unbounded along some sequence of densities. It does not say that its absolute value tends to $\infty$, it gives no sign and no rate for a single $D_s$, and it does not say that a particular region, or an interval that is not truncated, fails.
+\item Theorem~\ref{BB} says that the mean action of $D_s$ is unbounded along some sequence of densities. It does not say that its absolute value tends to $\infty$, it gives no sign and no rate for a single $D_s$, and it does not say that a particular region, or an interval that is not truncated, fails. For whole causal intervals this is proved in the later paper \cite[Corollary~2]{C4}: in the spacetime used here there is an open set of pairs $(p,q)$ for which $J^+(p)\cap J^-(q)$ lies in a region with vanishing Ricci tensor, and for almost all of them the mean action with four layers tends to $-\infty$ like $-\rho^{3/14}$ (computer-assisted: the sign of $J$).
 \item Nothing is proved about fluctuations. On a single sprinkling the fluctuations of $B$ grow with $\rho$ as well; to control them one uses smeared operators, see Remark~\ref{smear}.
 \item The growth is slow and the coefficient small: $\frac4{\sqrt6}I=0.032$.
 \end{itemize}
@@ -354,7 +354,7 @@ The folder \texttt{programs} of the repository \texttt{quantavane-causal-set-cau
 The search was made on 23 and 24 December 2026. \emph{Searched:} on INSPIRE the papers that cite \cite{D,BBD,MW,DLL}, the recent ones that cite \cite{BD,DG,G}, and a full text search for causal sets together with caustics, conjugate points and cut loci (titles read); the arXiv listings of October to December 2026 in gr-qc (titles); DataCite, which covers Zenodo and OSF, for causal sets with the d'Alembertian, the action, caustics and conjugate points (titles, and the abstracts of the closest records); HAL; the texts of \cite{BBD,Be,Bth,D,DG,DLL,MW,MW2,Su}; the works interface of hexagonmath.org (six search words). In the nine texts the word ``caustic'' occurs only in \cite{BBD,MW2,Su}, and none of them treats the case. For version 1.1 we have read \cite{H}, \cite{An} and the files of \cite{K} named below. \emph{Not searched, or not read:} the text of \cite{He}, of which we know the abstract only; the lists of citing papers in OpenAlex and Semantic Scholar, which did not answer; viXra and ResearchGate; one older thesis that the full text search returned and that we did not open. Version 1.0 did not search GitHub and so missed the counterexample in \cite{K}, which is on a branch that code search does not see. If you know earlier work, please write to the author, and it will be credited.
 
 \section*{Versions}
-Version 1.0, 24 December 2026: first version. Version 1.1, 24 December 2026: the earlier counterexample in \cite{K} is credited. Version 1.2, 24 December 2026: Remarks 1, 3 and 4 now say what has been proved since in \cite{C3}, and \cite{C3} and \cite{U} are cited. The theorems, their numbers, the proofs and the programs are unchanged. No proof here uses \cite{C3}.
+Version 1.0, 24 December 2026: first version. Version 1.1, 24 December 2026: the earlier counterexample in \cite{K} is credited. Version 1.2, 24 December 2026: Remarks 1, 3 and 4 now say what has been proved since in \cite{C3}, and \cite{C3} and \cite{U} are cited. Version 1.3, 24 December 2026: the item on Theorem~\ref{BB} in Section~1 says what has been proved since in \cite{C4}. The theorems, their numbers, the proofs and the programs are unchanged. No proof here uses \cite{C3} or \cite{C4}.
 
 \section*{Use of AI tools}
 Artificial intelligence was used for assistance in this work: in finding and writing the proofs, in the programs, in the literature search, in the internal checks and in the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
@@ -372,6 +372,7 @@ Artificial intelligence was used for assistance in this work: in finding and wri
 \bibitem{Bu} M.~A.~Buchner, The structure of the cut locus in dimension less than or equal to six, Compositio Math.\ 37 (1978) 103--119.
 \bibitem{C2} A.~Canli, The continuum limit of the four-dimensional causal set action in regions without null conjugate points, preprint, December 2026.\newline \texttt{https://github.com/arhancanli/quantavane-causal-set-continuum-limit}
 \bibitem{C3} A.~Canli, Volume-kernel causal set d'Alembertians at light-cone cusps: stability in flat space or a continuum limit, not both, preprint, version 1.0, 24 December 2026.\newline \texttt{https://github.com/arhancanli/quantavane-causal-set-stability-at-cusps}
+\bibitem{C4} A.~Canli, The mean causal set action of regions whose light cones have cusps, preprint, version 1.0, 24 December 2026.\newline \texttt{https://github.com/arhancanli/quantavane-causal-set-action-at-cusps}
 \bibitem{D} F.~Dowker, Boundary contributions in the causal set action, Class.\ Quantum Grav.\ 38 (2021) 075018, arXiv:2007.13206.
 \bibitem{DG} F.~Dowker, L.~Glaser, Causal set d'Alembertians for various dimensions, Class.\ Quantum Grav.\ 30 (2013) 195016, arXiv:1305.2588.
 \bibitem{DLL} F.~Dowker, R.~Liu, D.~Lloyd-Jones, Timelike boundary and corner terms in the causal set action, Class.\ Quantum Grav.\ 42 (2025) 205006, arXiv:2501.00139.
